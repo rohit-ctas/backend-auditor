@@ -1,0 +1,118 @@
+[
+  {
+    "method": "GET",
+    "path": "/<dynamic:dynamicSegment>",
+    "status": "unresolved_dynamic",
+    "framework": "express",
+    "file": "src/app.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/admin/stats",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/routes/admin.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" }
+    ]
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/admin/users/:id",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/routes/admin.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/legacy-export",
+    "status": "documented_only",
+    "framework": "openapi",
+    "file": "openapi.yaml",
+    "middlewares": [],
+    "documentedIn": ["openapi.yaml"]
+  },
+  {
+    "method": "GET",
+    "path": "/api/me",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/app.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" },
+      { "name": "requireAuth", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/orders",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/app.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" },
+      { "name": "requireAuth", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/orders",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/app.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" },
+      { "name": "requireAuth", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/users/:id",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/routes/users.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" },
+      { "name": "requireAuth", "kind": "auth" }
+    ],
+    "documentedIn": ["openapi.yaml"]
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/users/:id/profile",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/routes/users.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" },
+      { "name": "requireAuth", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/users/register",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/routes/users.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": "static_resolved",
+    "framework": "express",
+    "file": "src/app.js",
+    "middlewares": [
+      { "name": "express.json", "kind": "other" }
+    ],
+    "documentedIn": ["openapi.yaml"]
+  }
+]

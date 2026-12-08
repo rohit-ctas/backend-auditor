@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@backend-auditor/core": ["./packages/core/src/index.ts"],
+      "@backend-auditor/core/runtime": ["./packages/core/src/runtime/index.ts"],
+      "@backend-auditor/mcp-server": ["./packages/mcp-server/src/index.ts"],
+      "@backend-auditor/cli": ["./packages/cli/src/index.ts"],
+      "@backend-auditor/gateway": ["./packages/gateway/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["node_modules", "**/dist", "fixtures"]
+}

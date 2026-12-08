@@ -1,0 +1,12 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Nest Vuln Fixture", "version": "1.0.0" },
+  "paths": {
+    "/api/v1/users/{id}": {
+      "get": { "summary": "Get user" }
+    },
+    "/api/v1/reports/export": {
+      "post": { "summary": "Documented only export endpoint" }
+    }
+  }
+}

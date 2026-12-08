@@ -1,0 +1,57 @@
+[
+  {
+    "method": "GET",
+    "path": "/api/v1/admin/<dynamic:dynamicAdminPath>",
+    "status": "unresolved_dynamic",
+    "framework": "nestjs",
+    "file": "src/admin.controller.ts",
+    "middlewares": []
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/v1/admin/users/:id",
+    "status": "static_resolved",
+    "framework": "nestjs",
+    "file": "src/admin.controller.ts",
+    "middlewares": []
+  },
+  {
+    "method": "POST",
+    "path": "/api/v1/reports/export",
+    "status": "documented_only",
+    "framework": "openapi",
+    "file": "openapi.json",
+    "middlewares": [],
+    "documentedIn": ["openapi.json"]
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/users/:id",
+    "status": "static_resolved",
+    "framework": "nestjs",
+    "file": "src/users.controller.ts",
+    "middlewares": [
+      { "name": "JwtAuthGuard", "kind": "auth" }
+    ],
+    "documentedIn": ["openapi.json"]
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/v1/users/:id",
+    "status": "static_resolved",
+    "framework": "nestjs",
+    "file": "src/users.controller.ts",
+    "middlewares": [
+      { "name": "JwtAuthGuard", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/v1/users/public/directory",
+    "status": "static_resolved",
+    "framework": "nestjs",
+    "file": "src/users.controller.ts",
+    "middlewares": [],
+    "publicDecorator": true
+  }
+]

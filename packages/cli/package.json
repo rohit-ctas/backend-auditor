@@ -1,0 +1,41 @@
+{
+  "name": "@rohit_undhad/backend-auditor",
+  "version": "0.1.0",
+  "description": "Read-only API inventory, auth-coverage, and security auditor for Node.js backends over MCP",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "backend-auditor": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./runtime": {
+      "import": "./dist/runtime.cjs",
+      "default": "./dist/runtime.js"
+    }
+  },
+  "files": [
+    "dist",
+    "rules",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "ts-morph": "^28.0.0",
+    "yaml": "^2.9.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@backend-auditor/core": "*",
+    "@backend-auditor/mcp-server": "*"
+  }
+}

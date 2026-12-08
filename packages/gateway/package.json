@@ -1,0 +1,26 @@
+{
+  "name": "@backend-auditor/gateway",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "start": "node ./dist/server.js serve",
+    "key:create": "node ./dist/server.js create-key",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@backend-auditor/core": "*",
+    "@backend-auditor/mcp-server": "*",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "mongodb": "^7.10.0",
+    "zod": "^3.25.0"
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "method": "GET",
+    "path": "/<dynamic:dynUrl>",
+    "status": "unresolved_dynamic",
+    "framework": "fastify",
+    "file": "src/server.js",
+    "middlewares": []
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/admin/purge",
+    "status": "static_resolved",
+    "framework": "fastify",
+    "file": "src/server.js",
+    "middlewares": []
+  },
+  {
+    "method": "GET",
+    "path": "/api/orders",
+    "status": "static_resolved",
+    "framework": "fastify",
+    "file": "src/plugins/orders.js",
+    "middlewares": [
+      { "name": "authenticate", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "GET",
+    "path": "/api/orders/:id",
+    "status": "static_resolved",
+    "framework": "fastify",
+    "file": "src/plugins/orders.js",
+    "middlewares": [
+      { "name": "authenticate", "kind": "auth" }
+    ],
+    "documentedIn": ["openapi.yaml"]
+  },
+  {
+    "method": "POST",
+    "path": "/api/payments",
+    "status": "static_resolved",
+    "framework": "fastify",
+    "file": "src/server.js",
+    "middlewares": [
+      { "name": "authenticate", "kind": "auth" }
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/webhooks/stripe",
+    "status": "documented_only",
+    "framework": "openapi",
+    "file": "openapi.yaml",
+    "middlewares": [],
+    "documentedIn": ["openapi.yaml"]
+  },
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": "static_resolved",
+    "framework": "fastify",
+    "file": "src/server.js",
+    "middlewares": []
+  }
+]

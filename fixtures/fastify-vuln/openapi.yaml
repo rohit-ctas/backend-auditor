@@ -1,0 +1,17 @@
+openapi: 3.0.3
+info:
+  title: Fastify Vuln Fixture
+  version: 1.0.0
+paths:
+  /api/orders/{id}:
+    get:
+      summary: Get order
+      responses:
+        '200':
+          description: OK
+  /api/webhooks/stripe:
+    post:
+      summary: Documented only webhook
+      responses:
+        '200':
+          description: OK

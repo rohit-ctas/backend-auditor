@@ -1,0 +1,10 @@
+{
+  "name": "fixture-fastify-vuln",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "mongoose": "^8.8.0"
+  }
+}

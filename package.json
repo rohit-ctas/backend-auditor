@@ -1,0 +1,28 @@
+{
+  "name": "backend-auditor-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @backend-auditor/core && npm run build -w @backend-auditor/mcp-server && npm run build -w @rohit_undhad/backend-auditor && npm run build -w @backend-auditor/gateway",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "biome check packages",
+    "lint:fix": "biome check --write packages",
+    "test": "vitest run",
+    "test:safety": "vitest run packages/core/src/safety",
+    "test:e2e": "vitest run tests/e2e"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^22.13.0",
+    "tsup": "^9.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

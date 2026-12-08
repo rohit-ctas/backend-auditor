@@ -1,0 +1,34 @@
+rules:
+  - id: node-eval-injection
+    patterns:
+      - pattern-either:
+          - pattern: eval($X)
+          - pattern: new Function($X)
+    message: Dynamic code evaluation via eval() or new Function()
+    languages: [javascript, typescript]
+    severity: ERROR
+    metadata:
+      cwe: ["CWE-95"]
+      owasp: ["API8:2023"]
+
+  - id: node-sql-template-concat
+    patterns:
+      - pattern-either:
+          - pattern: $DB.query(`...${$VAR}...`)
+          - pattern: $DB.$queryRawUnsafe(...)
+    message: Potential SQL injection via unsafe query string interpolation
+    languages: [javascript, typescript]
+    severity: ERROR
+    metadata:
+      cwe: ["CWE-89"]
+      owasp: ["API8:2023"]
+
+  - id: node-child-process-exec
+    patterns:
+      - pattern: child_process.exec($CMD, ...)
+    message: Shell execution via child_process.exec() may allow command injection
+    languages: [javascript, typescript]
+    severity: WARNING
+    metadata:
+      cwe: ["CWE-78"]
+      owasp: ["API8:2023"]

@@ -1,0 +1,23 @@
+openapi: 3.0.3
+info:
+  title: Express Vuln Fixture API
+  version: 1.0.0
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/users/{id}:
+    get:
+      summary: Get user by ID
+      responses:
+        '200':
+          description: User
+  /api/legacy-export:
+    get:
+      summary: Documented only legacy endpoint
+      responses:
+        '200':
+          description: Export
