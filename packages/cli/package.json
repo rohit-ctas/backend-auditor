@@ -32,7 +32,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "ts-morph": "^28.0.0",
     "yaml": "^2.9.1",
-    "zod": "^3.25.0"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@backend-auditor/core": "*",

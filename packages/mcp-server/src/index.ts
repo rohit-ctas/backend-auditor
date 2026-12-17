@@ -455,8 +455,8 @@ export function createBackendAuditorMcpServer(options: CreateMcpServerOptions): 
       inputSchema: {
         endpointId: z.string().min(4).max(64),
         baseUrl: z.string().url(),
-        pathParams: z.record(z.string()).optional(),
-        queryParams: z.record(z.string()).optional(),
+        pathParams: z.record(z.string(), z.string()).optional(),
+        queryParams: z.record(z.string(), z.string()).optional(),
       },
       annotations: { readOnlyHint: true },
     },
